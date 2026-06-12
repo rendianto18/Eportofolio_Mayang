@@ -172,7 +172,7 @@ const DEFAULT_GALERI_SISWA: FotoGallery[] = [
     date: '18 Maret 2026',
     feedback: 'Umpan Balik Guru Pamong: "Penyampaian asertif, murid terdorong aktif menjawab pertanyaan pemantik dengan antusias."',
     stats: { likes: 42, views: 245 },
-    imageUrl: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80'
+    imageUrl: 'https://lh3.googleusercontent.com/d/1Q_ZvdfmvIh6c4UiakK2brRoLN95E1IhL'
   },
   {
     id: 'lab-1',
@@ -182,7 +182,7 @@ const DEFAULT_GALERI_SISWA: FotoGallery[] = [
     date: '25 Maret 2026',
     feedback: 'Saran DPT UKSW: "Bagus sekali penggunaan tutor sebaya karena menjaga siswa yang kurang cepat dapat mengejar ritme belajar kelas."',
     stats: { likes: 58, views: 312 },
-    imageUrl: 'https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=800&q=80'
+    imageUrl: 'https://lh3.googleusercontent.com/d/1Tiymk23gjsIX2kEhZAjeBON-pbrT_bnk'
   },
   {
     id: 'pres-1',
@@ -192,7 +192,7 @@ const DEFAULT_GALERI_SISWA: FotoGallery[] = [
     date: '5 April 2026',
     feedback: 'Ulasan Guru Sejawat: "Ide topologi fisik merupakan adaptasi pembelajaran terbaik untuk sekolah yang minim sarana simulasi simulator digital."',
     stats: { likes: 31, views: 189 },
-    imageUrl: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80'
+    imageUrl: 'https://lh3.googleusercontent.com/d/1NoY21XzzhTzPhvxsp64XL9hfWScJbyBB'
   },
   {
     id: 'disk-1',
@@ -202,7 +202,7 @@ const DEFAULT_GALERI_SISWA: FotoGallery[] = [
     date: '12 April 2026',
     feedback: 'Catatan Refleksi Diri: "Murid bekerja sama sangat kompak. Pembagian peran heterogen terbukti menurunkan status stres siswa lemah algoritma."',
     stats: { likes: 49, views: 277 },
-    imageUrl: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80'
+    imageUrl: 'https://lh3.googleusercontent.com/d/123agqI5kQ68ipeNZbKgaIEyd59LqNBTa'
   },
   {
     id: 'eval-1',
@@ -212,7 +212,7 @@ const DEFAULT_GALERI_SISWA: FotoGallery[] = [
     date: '19 April 2026',
     feedback: 'Evaluasi Kepala Sekolah: "Pemanfaatan asesmen berbasis gawai meningkatkan akurasi data nilai siswa secara cepat dan transparan."',
     stats: { likes: 37, views: 215 },
-    imageUrl: 'https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=800&q=80'
+    imageUrl: 'https://lh3.googleusercontent.com/d/1FccxFO-qB-yzflAHEgT2WZJZvDOJDf-G'
   },
   {
     id: 'bimbing-1',
@@ -222,7 +222,7 @@ const DEFAULT_GALERI_SISWA: FotoGallery[] = [
     date: '26 April 2026',
     feedback: 'Catatan Refleksi Diri: "Mentoring personal sangat efektif mengatasi kecemasan siswa dalam memahami error coding."',
     stats: { likes: 45, views: 233 },
-    imageUrl: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80'
+    imageUrl: 'https://lh3.googleusercontent.com/d/15ahiVmWEvRmLqk6yHBsaWJkQua3nJN4t'
   }
 ];
 
